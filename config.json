@@ -5,7 +5,7 @@
     "max_disk_percent": 90.0
   },
   "uptime_monitor": {
-    "check_interval_seconds": 10,
+    "check_interval_seconds": 5,
     "targets": [
       {
         "name": "Google DNS",
@@ -16,8 +16,8 @@
         "url": "https://boot.dev"
       },
       {
-        "name": "Web Test",
-        "url": "https://site-fake.com"
+        "name": "Github",
+        "url": "https://fake.web/"
       }
     ]
   }
