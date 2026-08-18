@@ -14,6 +14,10 @@
       {
         "name": "Boot.dev API",
         "url": "https://boot.dev"
+      },
+      {
+        "name": "Web Test",
+        "url": "https://site-fake.com"
       }
     ]
   }
