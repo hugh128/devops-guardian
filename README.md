@@ -2,12 +2,35 @@
 
 A lightweight, cross-platform command-line interface (CLI) tool designed for System Administrators and DevOps engineers to monitor local machine resource health and external service availability simultaneously in real-time.
 
+## Live Preview & Dashboards
+
+### Alert State Dashboard
+
+When system metrics exceed your configured safety thresholds, progress bars and status tags dynamically shift to warning colors to catch your attention immediately:
+
+![Alert Dashboard](./images/dashboard-alerts.png)
+
+### Healthy State Dashboard
+
+When all systems are operating normally under the maximum limits:
+
+![Healthy Dashboard](./images/dashboard-ok.png)
+
+### Instant Slack Notifications
+
+Real-time critical alerts dispatched directly to your operational Slack workspace via secured incoming webhooks:
+
+![Slack Alerts](./images/slack-notifications.png)
+
+---
+
 ## Features
 
+- **Rich Terminal UI/UX**: Using `rich` library to render sleek text panels, tabular alignments, and dynamic colored progress bars for system metrics.
 - **Internal Health Telemetry**: Monitors real-time local CPU usage, Memory (RAM) utilization, and Disk Space usage using `psutil`.
 - **External Uptime Monitoring**: Scrapes configured web URLs or APIs periodically using `requests`, measuring HTTP status codes and round-trip latency in milliseconds.
 - **Hot-Reloading Configuration**: Dynamically reads thresholds, targets, and intervals from `config.json` on every loop cycle. Adjust settings on the fly without restarting the script!
-- **Smart Slack Alerting**: Integrates seamlessly with Slack Incoming Webhooks to dispatch instant production alerts. Features an intelligent threshold state-machine to prevent spamming notifications.
+- **Slack Alerting**: Integrates seamlessly with Slack Incoming Webhooks to dispatch instant alerts. Features an intelligent threshold state-machine to prevent spamming notifications.
 - **Production Secret Isolation**: Uses `.env` environment files via `python-dotenv` to safeguard sensitive operational webhook URLs out of the code base.
 
 ---
@@ -21,7 +44,8 @@ devops-guardian/
 ├── README.md             # Project documentation and guide
 ├── config.json           # Non-sensitive targets and evaluation thresholds
 ├── main.py               # Main runtime execution script loop
-└── requirements.txt      # Third-party application library dependencies
+├── requirements.txt      # Third-party application library dependencies
+└── images/               # Gallery folder hosting image assets
 ```
 
 ---
